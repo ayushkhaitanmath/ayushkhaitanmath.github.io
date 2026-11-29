@@ -19,29 +19,6 @@ I co-organize an [AI and Math seminar]({{ '/ai-math-seminar' | relative_url }}) 
 
 This [guide to AI tools](https://ai-tools-rutgers.github.io/) helps Rutgers academics with no prior programming experience run code on GPUs and access other AI tools.
 
-My research is partially supported by a DARPA expMath grant and an AMS-Simons Travel grant.
+My research is partially supported by a DARPA expMath grant, Renaissance Philanthropy AI for Math fund,  and an AMS-Simons Travel grant.
 
-## Collaborators
 
-[Sanjeev Arora](https://www.cs.princeton.edu/~arora/)&nbsp;•
-[Jeffrey Case](https://sites.google.com/view/jeffreyscase)&nbsp;•
-[Bennett Chow](https://mathweb.ucsd.edu/~bechow/)&nbsp;•
-[Jui-Hui Chung](https://web.math.princeton.edu/~jc1220/)&nbsp;•
-[Liam Fowl](https://lhfowl.github.io/)&nbsp;•
-[Vijay Ganesh](https://vganesh1.github.io/)&nbsp;•
-[Alex Kontorovich](https://sites.math.rutgers.edu/~alexk/)&nbsp;•
-[Yuan Liao](https://github.com/liao9yuan)&nbsp;•
-[Hongzhou Lin](http://www.hongzhoulin.com/)&nbsp;•
-[Yueh-Ju Lin](https://sites.google.com/view/yuehjulin)&nbsp;•
-[Peng Lu](https://cas.uoregon.edu/directory/mathematics/all/penglu)&nbsp;•
-[Ishan Mata](https://sites.google.com/site/ishanmata)&nbsp;•
-[Bhargav Narayanan](https://sites.math.rutgers.edu/~narayanan/)&nbsp;•
-[Tomàs Ortega](https://tomasortega.net/)&nbsp;•
-[Simon Park](https://parksimon0808.github.io/)&nbsp;•
-[Ziyang Qin](https://qinziyang.com/)&nbsp;•
-[Aaron Tyrrell](https://aaron-tyrrell.com)&nbsp;•
-[Wei Yuan](https://www.genealogy.math.ndsu.nodak.edu/id.php?id=241215)&nbsp;•
-[Zhengyang Zhang](https://zhengyangzhang06.github.io/)&nbsp;•
-[Zijian Zhang](https://zjzh.me/)&nbsp;•
-[Ligeng Zhu](https://lzhu.me/)
-{: .collaborators}
