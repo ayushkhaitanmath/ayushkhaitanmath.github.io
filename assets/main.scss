@@ -70,6 +70,11 @@ details.read-more[open] > summary {
   margin-bottom: 1.3rem;
 }
 
+// Compact collaborator list on the homepage: keep each name on one line.
+.collaborators a {
+  white-space: nowrap;
+}
+
 // Schedule tables on the AI and Math Seminar page.
 .seminar-schedule {
   margin-bottom: $spacing-unit * 1.5;
