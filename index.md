@@ -19,6 +19,6 @@ I co-organize an [AI and Math seminar]({{ '/ai-math-seminar' | relative_url }}) 
 
 This [guide to AI tools](https://ai-tools-rutgers.github.io/) helps Rutgers academics with no prior programming experience run code on GPUs and access other AI tools.
 
-My research is partially supported by a DARPA expMath grant, Renaissance Philanthropy AI for Math fund,  and an AMS-Simons Travel grant.
+My research is partially supported by a DARPA expMath grant and an AMS-Simons Travel grant.
 
 
