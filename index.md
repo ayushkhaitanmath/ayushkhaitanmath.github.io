@@ -13,7 +13,7 @@ I am a Peretsman Scully Associate Research Scholar at Princeton University. Befo
 
 I completed my PhD in Mathematics at Penn State University, where my doctoral research was supported by a Pritchard dissertation fellowship. Before that, I earned a Bachelor of Engineering degree at BITS Pilani, India. 
 
-[Resume]({{ '/resume-oct2.pdf' | relative_url }}) · [ayush.khaitan@princeton.edu](mailto:ayush.khaitan@princeton.edu)
+[Resume]({{ '/resume_dec-7.pdf' | relative_url }}) · [ayush.khaitan@princeton.edu](mailto:ayush.khaitan@princeton.edu)
 
 I co-organize an AI and Math seminar at Princeton. I previously co-organized the [AI and Math seminar](https://ai-math-seminar.github.io/seminar/) at Rutgers. I am also an editor of the [Journal of Mathematics and Artificial Intelligence](https://i-aims.org/). 
 
