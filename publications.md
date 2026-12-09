@@ -9,6 +9,20 @@ permalink: /publications
 
   <h1 class="pubs__title">Publications</h1>
 
+    <!-- Paper: Goedel-Prover-V3 -->
+  <article class="pub">
+    <h2 class="pub__title"><em>Goedel-Prover-V3: A Frontier Lean Agent for Research-level Mathematics on a Single GPU</em></h2>
+    <div class="pub__authors"><strong>Authors:</strong> Simon Park, <a href="https://tomasortega.net/">Tomas Ortega</a>, Rodrigo Porto, Jui-Hui Chung, Yoonsang Lee, Yikai Wu, Qishuo Yin, Ayush Khaitan, <a href="https://sites.math.rutgers.edu/~alexk/">Alex Kontorovich</a>, <a href="https://www.cs.princeton.edu/~arora/">Sanjeev Arora</a>, Danqi Chen, <a href="https://lhfowl.github.io/">Liam Fowl</a></div>
+    <div class="pub__meta">2026, paper forthcoming
+      &nbsp;•&nbsp; <a href="https://princeton-pli.github.io/Goedel-Prover-V3/">Project page</a>
+      &nbsp;•&nbsp; <a href="https://github.com/princeton-pli/Goedel-Prover-V3">GitHub</a>
+      &nbsp;•&nbsp; <a href="https://huggingface.co/PrincetonPLI/Goedel-Prover-V3">Model weights</a>
+    </div>
+    <div class="pub__summary">
+      We develop Goedel-Prover-V3, an open-weight 27B model for formal theorem proving in Lean that can run on a single 80GB GPU in FP8 precision. Trained on proof trajectories generated using mini-Lean-agent, the model solves 99% of PutnamBench (665/672 at pass@4), 95% of FATE-H, 59% of FATE-X, and 37% of research-level theorems in ArXivLean (17/46 at pass@1). It achieves state-of-the-art performance among open-weight models on FATE-X and approaches the performance of much larger frontier models on research-level mathematics.
+    </div>
+  </article>
+
   <!-- Paper: Solutions to conjectures in geometric analysis (related to the calibration study) -->
   <article class="pub">
     <h2 class="pub__title"><em>Solutions to 17 conjectures in geometric analysis solved fully autonomously by ChatGPT</em></h2>
