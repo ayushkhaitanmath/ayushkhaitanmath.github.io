@@ -13,8 +13,6 @@ I am a Peretsman Scully Associate Research Scholar at Princeton Languages and In
 
 [Resume]({{ '/resume_dec-7.pdf' | relative_url }}) · [ayush.khaitan@princeton.edu](mailto:ayush.khaitan@princeton.edu)
 
-I grew up in Calcutta, and completed high school in Singapore as a Keppel Magus scholar from India. I then completed a bachelors degree in engineering from BITS Pilani, India, and a PhD in Mathematics from Penn State University, focusing on differential geometry. I was recently a Hill Assistant Professor at Rutgers University, New Brunswick, and now work at Princeton. 
-
 My research interests are in formalization, AI for Math and AI for Science. I hope to make small models robustly better in mathematics. 
 
 I co-organize an AI and Math seminar at Princeton. I previously co-organized the [AI and Math seminar](https://ai-math-seminar.github.io/seminar/) at Rutgers. I am also an editor of the [Journal of Mathematics and Artificial Intelligence](https://i-aims.org/). 
