@@ -13,7 +13,7 @@ I am a Peretsman Scully Associate Research Scholar at Princeton Languages and In
 
 [Resume]({{ '/resume_dec-7.pdf' | relative_url }}) · [ayush.khaitan@princeton.edu](mailto:ayush.khaitan@princeton.edu)
 
-My research interests are in formalization, AI for Math and AI for Science. I hope to make small models robustly better in mathematics. 
+My research interests are in formalization, AI for Math, and AI for Science, and differential geometry. I hope to make small models robustly better in research-level mathematics. 
 
 I co-organize an AI and Math seminar at Princeton. I previously co-organized the [AI and Math seminar](https://ai-math-seminar.github.io/seminar/) at Rutgers. I am also an editor of the [Journal of Mathematics and Artificial Intelligence](https://i-aims.org/). 
 
